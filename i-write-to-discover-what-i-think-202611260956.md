@@ -20,9 +20,7 @@ This means we can start without a destination in mind. Just start and see where 
 
 Link:
 - [Life is but a dream — kestrelcreek.com](https://www.kestrelcreek.com/wooden-zen/lkrp7uisinnygbmdus93qksdzwy4nj)
-
----
 - [^1]: John Cage, "Lecture on Nothing"
 - [^2]: Sarah Manguso, "Ongoingness: The End of a Diary"
 
-<!-- archive-revision: 2485dfe8a085697376ac9470b0e3fa91ad6bfb2e1298a2eecb020145a7fc2baf -->
+<!-- archive-revision: 53b8d33efd3c1babf87622402891f91ea144f570ebbb649f6043eacf5cb8db6c -->
