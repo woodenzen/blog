@@ -14,4 +14,7 @@ I change in the act of writing. The writing is my thinking. It changes how I thi
 
 The act of writing can be seen as theater. John Cage was famous for treating his writing as performance. Like his musical compositions, his writing confronts expectations and interrupts them. Reading Cage, you stumble into his extraordinary pull toward new places and experiences. The wild places of imagination. He wrote for the performance of reading the words, as you'd compose for the performance of a piece of music.
 
-<!-- archive-revision: 036edfe613fb90a0c245185f4cbdf0185c71bc403093e6797a6ed2277bd38096 -->
+1. John Cage (1961): _Silence: lectures and writings_, Middletown, Conn.: Wesleyan University Press
+2.
+
+<!-- archive-revision: 4316a13038569446e1b4cf53540c0fe0bfd42128970a6fbfde09bec1feff5664 -->
