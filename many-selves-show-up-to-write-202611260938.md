@@ -2,7 +2,7 @@
 title: Many selves show up to write
 date: 2026-12-03
 tags:
-- john_cage
+- john-cage
 - zen
 - Music
 - writing
@@ -17,4 +17,4 @@ The act of writing can be seen as theater. John Cage was famous for treating his
 1. John Cage (1961): _Silence: lectures and writings_, Middletown, Conn.: Wesleyan University Press
 2.  [Lecture on Nothing](https://seansturm.files.wordpress.com/2012/09/john-cage-lecture-on-nothing.pdf)
 
-<!-- archive-revision: da02ad38aa0f39ae12848b95754267cd6e13620ce5868ea5aac42f58570d7df1 -->
+<!-- archive-revision: 2bef5afc0eca36b7c516cb09699ffd36cb1a55492d45848c884d2832bce12ad3 -->
