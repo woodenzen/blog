@@ -5,44 +5,43 @@ date: 2025-01-01
 archive_tags:
 tags:
 description: What I'm doing now.
+draft: false
 ---
 ## My Now Page
 
-Last Updated: 2026.11.22
+Last Updated: 2026.12.07
 
 # What I’m Doing Now
 
-- Finding small openings for writing, reading, and the woodshop while caring for Mary. This has been a harder week, and I’m finishing it with a cold. Rest has moved up the list.
-- Keeping in touch with friends, arranging rides, and making room for conversations that go beyond the business of getting through the day. Mary and I are looking forward to Thanksgiving potluck dinner with Jeri and Andy.
-- Enjoying the family photographs that arrived in the mail. Mary spent an hour looking through them and telling stories. A photograph can give an afternoon somewhere unexpected to go.
+- Making room for writing, reading, walks, and the woodshop while keeping a household moving. The week has felt crowded; the different kinds of work do not politely take turns.
+- A bout of illness changed my plans and cost me a shop day. I’m trying to work from the energy I actually have, and to let rest count as part of the schedule.
+- Keeping friendship in the week through texts and conversation. A possible pizza evening with friends is in view.
 
 #### WRITING
 
-- Building a simpler path from a passage in my Bear journal to a blog draft. I now have a “Blog Work” note to help me find the pieces waiting for attention. The next part is using it regularly.
-- Practicing paraphrasing, a paragraph at a time. I’m working with a young fire watcher, the rhythm of his days, and weather that interrupts the watching. It takes more attention than swapping a few words.
-- My Grave Peak essay is still on the desk. It received less time than I wanted this week. The abstract deadline for the 2027 Lookout Conference is February 1, and I want to get back to the writing.
+- Writing still helps me discover what I think. This week I put several short pieces into the world, including [Eroticize Existence](https://notes.willsimpson.org/n/eroticize-existance-202611290948/), [I write to discover what I think](https://notes.willsimpson.org/n/i-write-to-discover-what-i-think-202611260956/), [Many selves show up to write](https://notes.willsimpson.org/n/many-selves-show-up-to-write-202611260938/), and [Permission](https://notes.willsimpson.org/n/permission-202611291136/).
+- The Grave Peak essay and its Lookout Conference abstract remain on my desk. The abstract is due February 1, and I’m trying to keep the thread alive without making every day a deadline.
 
 #### READING
 
-- *No Recipe: Cooking as Spiritual Practice* by Edward Espe Brown, reading with Joe. I’ve been gathering notes and thinking about how its ideas carry into woodworking and photography as well as cooking.
-- *Seeing That Frees: Meditations on Emptiness and Dependent Arising* by Rob Burbea remains an ongoing read. I’d like to give reading more of the time that disappears into browsing.
+- I finished *Good Writing: 36 Ways to Improve Your Sentences* on December 1. I’ve started *The Dutch House* by Ann Patchett, read by Tom Hanks, and I’m continuing *No Recipe* with Joe and *Seeing That Frees* by Rob Burbea.
 
 #### HEALTH & VISION
 
-- Continuing to track my blood pressure, walk, and eat more intentionally. This week I’ve been drinking more plain water and paying attention to between-meal snacks.
-- Learning the new television and setting up my iPad mini for reading and other everyday work. Fewer remotes already make the living room easier to manage.
-- Making use of help at home so I can get out to the shop and attend to my own appointments. A few hours with someone else taking responsibility make a difference.
+- Illness narrowed this week’s plans. A simpler meal rhythm and help from others are making the week easier to carry, and I’m trying to leave some space for my own interests within it.
 
 #### WOODWORKING
 
-- Rakusu rings are bringing some interesting conversations about wood. One design question has me looking at curly cherry and a little pale sapwood to suggest the colors of a red fox’s tail. Other conversations involve mesquite, madrone, and lighter-toned woods.
-- There is box elder burl waiting to become refrigerator magnets, along with peppermill mechanisms and Christmas ornaments in progress. I want to protect some time for turning as the holidays approach.
+- Three rakusu rings went into the mail, and a new custom inquiry brought me back to wood samples, shape, and color. These small objects keep opening conversations and taking form.
+- I’ve started making peppermills and am preparing the wood for the next step. Thursday’s respite time is a plan for getting back to that work.
 
 #### EVERYDAY EXPERIMENTS
 
-- Continuing my weekly pizza practice. This week’s attempt taught me something about cheese and leaving the dough in the oven too long. Apparently the oven has not read my intentions.
-- Putting AI to work on the chores around writing: finding drafts, keeping track of posts, and preparing this page. The point is to leave more time for the things I wanted to do in the first place.
+- Mary and I watched a video about a Paris bakery turning out breads and pastries. It was a small pleasure to be absorbed in the same thing together.
+- I keep finding that ordinary contact matters: a text to a friend, a conversation over coffee, a generous ride, a possible pizza evening. They are small openings in a very full week.
 
 ---
 
 Hat tip to David Sparks for the idea for [this “Now” page](https://www.macsparky.com/now/). I’m not great at social media, but this page lets me check in with the world and update you, as David recommends, just as I would when catching up with an old friend.
+
+<!-- now-page-revision: c77a9ddda10e3681c95ce12f97883cf3a9efda0c0163637eb9488222aa40d070 -->
