@@ -4,7 +4,7 @@
   permalink: function({ page, app }) {
     const url = this.slugifyPath(page.filePathStem).replace(/\/index$/, '');
     const isRoot = url === "";
-    if (isRoot) return "/";
+    if (isRoot) return "/about/";
 
     const pathPrefix = app.notes.pathPrefix.replace(/^\/|\/$/, '');
     return `/${[pathPrefix, url].filter(Boolean).join('/')}/`;

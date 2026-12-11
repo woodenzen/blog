@@ -19,6 +19,12 @@ export default defineConfig({
   sidebar: {
     links: [
       {
+        url: "/about/",
+        label: "About Will",
+        icon: "user",
+        openInNewTab: false,
+      },
+      {
         url: "https://willsimpson.netlify.app/n/now",
         label: "My Now Page",
         icon: "clock",

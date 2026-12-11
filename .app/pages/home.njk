@@ -1,0 +1,20 @@
+---
+layout: false
+permalink: /
+eleventyExcludeFromCollections: true
+---
+{% set post = collections.allPosts | query({ filter: [['filePathStem', 'isNotEqual', '/now']], limit: 1 }) | first %}
+{% set destination = (post.url or '/about/') | htmlBaseUrl %}
+{% set title = post.data.title or post.fileSlug or 'About Will' %}
+<!doctype html>
+<html lang="{{ app.lang }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="refresh" content="0; url={{ destination | escape }}">
+    <title>{{ title | escape }}</title>
+  </head>
+  <body>
+    <p><a href="{{ destination | escape }}">{{ title | escape }}</a></p>
+  </body>
+</html>
