@@ -1,6 +1,7 @@
 import appData from "../../../_data/app.js";
 import { notesModule } from "../notes/index.js";
 import { dynamicContentModule } from "../dynamic-content/index.js";
+import { comparePostOrder } from "../../shared/post-order.js";
 
 export const sidebarSectionsCollection =
   (eleventyConfig) => (collectionApi) => {
@@ -17,8 +18,8 @@ export const sidebarSectionsCollection =
 
         if (!filteredNotes.length) return [];
 
-        // Sort filteredNotes by date in descending order
-        filteredNotes = filteredNotes.sort((a, b) => new Date(b.date) - new Date(a.date));
+        // Current notes stay first; the archive follows in original publication order.
+        filteredNotes = filteredNotes.sort(comparePostOrder);
 
         return [
           {

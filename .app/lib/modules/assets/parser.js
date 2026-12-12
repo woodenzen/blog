@@ -15,24 +15,26 @@ export async function transformParser(content) {
 
   if (!outputPath || !outputPath.endsWith(".html")) return content;
   if (!inputPath.endsWith(".md")) return content;
-  if (!content.includes("<img")) return content;
+  if (!content.includes("<img") && !content.includes("<a")) return content;
 
   const templateDir = path.dirname(path.resolve(inputPath));
   const outputDir = path.dirname(path.resolve(outputPath));
 
   const $ = cheerio.load(content);
-  const elements = $("img")
+  const elements = $("img[src], a[href]")
     .toArray()
     .filter((img) => {
-      const src = img.attribs.src;
-      return isRelative(src) && isImageFile(src);
+      const src = img.attribs[img.name === "a" ? "href" : "src"];
+      return src && !/^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(src) && isRelative(src) && isImageFile(src);
     });
 
   if (!elements.length) return content;
 
+  const copied = new Map();
   await Promise.all(
     elements.map(async (img) => {
-      const src = img.attribs.src;
+      const attribute = img.name === "a" ? "href" : "src";
+      const src = img.attribs[attribute];
       const sourcePath = path.join(templateDir, src);
 
       if (!fs.existsSync(sourcePath)) {
@@ -42,11 +44,16 @@ export async function transformParser(content) {
         return;
       }
 
-      const paths = await buildPaths(templateDir, outputDir, src);
-      $(img).attr("src", paths.newSrc);
-
-      fs.mkdirSync(paths.destDir, { recursive: true });
-      await fs.promises.copyFile(paths.sourcePath, paths.destPath);
+      if (!copied.has(src)) {
+        copied.set(src, (async () => {
+          const paths = await buildPaths(templateDir, outputDir, src);
+          fs.mkdirSync(paths.destDir, { recursive: true });
+          await fs.promises.copyFile(paths.sourcePath, paths.destPath);
+          return paths;
+        })());
+      }
+      const paths = await copied.get(src);
+      $(img).attr(attribute, paths.newSrc);
     })
   );
 

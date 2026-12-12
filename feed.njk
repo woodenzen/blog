@@ -17,7 +17,7 @@ layout: false
       <title>{{ post | rssTitle | escapeXml }}</title>
       <link>https://willsimpson.netlify.app{{ post.url }}</link>
       <guid isPermaLink="true">https://willsimpson.netlify.app{{ post.url }}</guid>
-      <pubDate>{{ (post.data.cdate or post.date) | rssDate }}</pubDate>
+      <pubDate>{{ (post.data.original_published_at if post.data.wooden_zen_import and post.data.original_published_at else (post.data.cdate or post.date)) | rssDate }}</pubDate>
       <description><![CDATA[{{ post.content | rssPlainText | cdataSafe | safe }}]]></description>
       <content:encoded><![CDATA[{{ post.content | cleanHtml | cdataSafe | safe }}]]></content:encoded>
     </item>

@@ -1,3 +1,8 @@
 ./../.app/dist/
 ./../.app/node_modules/
 ./../README.md
+
+./../AGENTS.md
+
+# Local import samples are for review only.
+./../.app/imports/wooden-zen/

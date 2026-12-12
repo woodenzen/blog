@@ -1,5 +1,6 @@
 import { isDraft } from '../../shared/is-draft.js';
 import * as cheerio from 'cheerio';
+import { comparePostOrder } from '../../shared/post-order.js';
 
 export const rssModule = {
   setup: (eleventyConfig) => {
@@ -9,7 +10,7 @@ export const rssModule = {
         .getFilteredByGlob('../*.md')
         .filter(item => item.fileSlug !== 'index')
         .filter(item => !isDraft(item.data))
-        .sort((a, b) => new Date(b.data.cdate || b.date) - new Date(a.data.cdate || a.date));
+        .sort((a, b) => comparePostOrder(a, b, { preferCdate: true }));
     });
 
     // Add a filter to format dates for RSS

@@ -2,5 +2,7 @@
 node_modules/
 dist/
 .parcel-cache/
+.now-page-backups/
+imports/
 First 11ty note 202412041947.md
 Blog Testing.md
