@@ -6,6 +6,18 @@
   line-height: 1.72;
 }
 
+.article img {
+  // Scale both dimensions together, including images with HTML width/height attributes.
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  // Leave room for the sticky header and breathing space on short screens.
+  max-height: calc(100vh - 6rem);
+  max-height: calc(100svh - 6rem);
+  object-fit: contain;
+  margin-inline: auto;
+}
+
 .article blockquote {
   border-inline-start-color: var(--color-primary-line);
   background: var(--color-neutral-bg-subtle);
