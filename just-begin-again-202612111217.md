@@ -10,12 +10,12 @@ description: I could have been present with Mary
 
 I imploded. She putzed around, looking for her hat. Our ride to her exercise class was already here to pick us up. It was not the first time. I could have done more to help her. But I didn't; instead, the better angels of my nature flew away. 
   
-"Aubry is here."
-"I'm looking for my hat."
-"Here is one."
-"No, not that one."
-"Can I help?"
-"No, let me do it."  
+"Aubry is here."  
+"I'm looking for my hat."  
+"Here is one."  
+"No, not that one."  
+"Can I help?"  
+"No, let me do it."    
 
 Suddenly the basket with her exercise equipment drops from my hands, and my body tries to escape. 
 She says, "Why did you do that?"  
@@ -32,4 +32,4 @@ This is practice with writing a scene. Telling a story over coffee. This is a wr
 Actual writing tip:
 > Imagine you're having coffee with someone whose intelligence you respect, whose company you enjoy, and whose curiosity you would like to arouse.
 
-<!-- archive-revision: 75baabea5cbbf1bf67ede8c79bcfa5aa28c923ba957cbd3e02894eba810351fa -->
+<!-- archive-revision: 9134e502ed7414fa3c0f6a855b84bb1d146a51fa3444a16ce2f837b1e1354b9d -->
