@@ -25,4 +25,7 @@ Hat tip to [Pause and reset](https://alearningaday.blog/2026/12/10/pause-and-res
 
 This is practice with writing a scene. Telling a story over coffee. This is a writing tip I learned that can help you cut some explanation and make the story more vivid. Let me know what you think. I tried not to explain anything. Was I successful?
 
-<!-- archive-revision: e1b5dd1e549cb6f737dc70ed542745d309cacbb6886fd22eeb2aa9f8141afe9c -->
+Actual writing tip:
+> Imagine you're having coffee with someone whose intelligence you respect, whose company you enjoy, and whose curiosity you would like to arouse.
+
+<!-- archive-revision: 478092af6f4aeb3c7423f1b47e90405838bf37fbee411a2a245353ef0f244bbb -->
