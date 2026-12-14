@@ -18,16 +18,18 @@ I imploded. She putzed around, looking for her hat. Our ride to her exercise cla
 "No, let me do it."  
 
 Suddenly the basket with her exercise equipment drops from my hands, and my body tries to escape. 
-She says, "Why did you do that?"
+She says, "Why did you do that?"  
+
 Eventually, we get out the door and into the van.
-I used to have a little ritual at the front door. On my way out, I'd say to myself, *Now I'm practicing with the world.* On my way in, *Now I'm practicing with Mary.*
-Only when we came home did I remember.
+I used to have a little ritual at the front door. On my way out, I'd say to myself, *Now I'm practicing with the world.* On my way in, *Now I'm practicing with Mary.*  
 
-Hat tip to [Pause and reset](https://alearningaday.blog/2026/12/10/pause-and-reset/)
+Only when we came home did I remember.  
 
-This is practice with writing a scene. Telling a story over coffee. This is a writing tip I learned that can help you cut some explanation and make the story more vivid. Let me know what you think. I tried not to explain anything. Was I successful?
+Hat tip to [Pause and reset](https://alearningaday.blog/2026/12/10/pause-and-reset/)  
+
+This is practice with writing a scene. Telling a story over coffee. This is a writing tip I learned that can help you cut some explanation and make the story more vivid. Let me know what you think. I tried not to explain anything. Was I successful?  
 
 Actual writing tip:
 > Imagine you're having coffee with someone whose intelligence you respect, whose company you enjoy, and whose curiosity you would like to arouse.
 
-<!-- archive-revision: 2150809b51060a2fa738989d3a4028061d50af43751cc0f497a3ef8dd160018e -->
+<!-- archive-revision: 75baabea5cbbf1bf67ede8c79bcfa5aa28c923ba957cbd3e02894eba810351fa -->
