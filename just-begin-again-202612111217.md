@@ -8,7 +8,7 @@ tags:
 description: I could have been present with Mary
 ---
 
-I imploded. She putzed around, looking for her hat. Our ride to her exercise class was already here to pick us up. It was not the first time. I could have done more to help her. But I didn't; instead, the better angels of my nature flew away, leaving me defenseless. 
+I imploded. She putzed around, looking for her hat. Our ride to her exercise class was already here to pick us up. It was not the first time. I could have done more to help her. But I didn't; instead, the better angels of my nature flew away. 
 "Aubry is here."
 "I'm looking for my hat."
 "Here is one."
@@ -25,4 +25,4 @@ Hat tip to [Pause and reset](https://alearningaday.blog/2026/12/10/pause-and-res
 
 This is practice with writing a scene. Telling a story over coffee. This is a writing tip I learned that can help you cut some explanation and make the story more vivid. Let me know what you think. I tried not to explain anything. Was I successful?
 
-<!-- archive-revision: 2d474cd2479b88a54466068794fe9c1db2dbf19e1fe1664a247fd41960974eea -->
+<!-- archive-revision: e1b5dd1e549cb6f737dc70ed542745d309cacbb6886fd22eeb2aa9f8141afe9c -->
