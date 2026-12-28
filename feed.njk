@@ -12,7 +12,7 @@ layout: false
     <language>en-us</language>
     <lastBuildDate>{{ now | rssDate }}</lastBuildDate>
     <atom:link href="https://willsimpson.netlify.app/feed.xml" rel="self" type="application/rss+xml" />
-    {%- for post in collections.allPosts %}
+    {%- for post in collections.allPosts | query({ limit: 20 }) %}
     <item>
       <title>{{ post | rssTitle | escapeXml }}</title>
       <link>https://willsimpson.netlify.app{{ post.url }}</link>
